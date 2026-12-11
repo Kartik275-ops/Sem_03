@@ -1,0 +1,70 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Chat</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/new.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="icon">💬</div>
+            <div>
+                <h2>New Chat</h2>
+                <p>Start a new conversation</p>
+            </div>
+        </div>
+
+        <form method="POST" action="/chats">
+
+            <div class="input-group">
+                <label for="from">Your Name</label>
+                <input
+                    type="text"
+                    id="from"
+                    name="from"
+                    placeholder="Who are you?"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="to">Receiver</label>
+                <input
+                    type="text"
+                    id="to"
+                    name="to"
+                    placeholder="Who do you want to message?"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="msg">Message</label>
+                <textarea
+                    id="msg"
+                    name="msg"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">
+                <span>Send Message</span>
+                <span class="arrow">➤</span>
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

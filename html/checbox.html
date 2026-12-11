@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checkbox And Radio buttons</title>
+</head>
+<body>
+    <form action="/server">
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I agree to the terms and conditions</label>
+       
+
+        <hr>
+
+        <div>
+        <input type="radio" name="fruit" id="apple"  value="apple">
+        <label for="apple">Apple</label>
+        <input type="radio" name="fruit" id="mango" value="mango">
+        <label for="mango">mango</label>
+        <input type="radio" name="fruit" id="banana" value="banana">
+        <label for="banana">Banana</label>
+        
+        </div>
+
+        <hr>
+
+        <div>
+            choose your subjects:
+        <input type="checkbox" id="html" name="html" value="html">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="css" value="css">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="js" name="js" value="js">
+        <label for="js">JavaScript</label>
+        
+        </div>
+
+        <hr>
+
+        <div>
+            Choose your profession:
+            <select name="profession" id="profession">
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+                <option value="developer">Developer</option>
+            </select>
+        </div>
+        
+        <label for="vol"> Select your volume level</label>
+        <input type="range" id="vol" min="0" max="100" name="volume">
+        
+        <hr>
+         <label for="feedback">Please provide your feedback:</label>
+        <textarea id="feedback" name="feedback" rows="5" cols="100" placeholder="write your feedback here"></textarea>
+
+        <hr>
+
+        <button>Submit</button>
+
+    </form>
+
+  
+    
+    
+        
+
+    
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+h1{
+    background-color:aqua;
+    color:rgb(209,4,169);
+    border: solid;
+
+     /* text-align: center;            text moves to the center  if h1 gives 50% position thrn text moves his 50% position half */
+      text-align: justify;
+       
+}
+        
+
+p{
+    color:blue;
+    background-color: gray;
+    font-weight: bold; 
+    text-decoration:line-through;
+    line-height: 2.5;
+}
+
+button{
+    background-color:yellow;
+    color: red;
+}
+
+h2{
+    text-decoration:red underline;
+    font-weight: bold;
+    font-size: 30px;
+    
+}
+
+
+
+
+
